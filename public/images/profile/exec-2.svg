@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="55%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102136"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <rect width="600" height="760" fill="url(#halo)"/>
+  <g fill="none" stroke="#4ADE80" stroke-opacity="0.18" stroke-width="1.5">
+    <rect x="116" y="128" width="368" height="368" rx="184"/>
+    <circle cx="300" cy="312" r="236" stroke-dasharray="10 8"/>
+  </g>
+  <g>
+    <path d="M 98 760 C 102 568, 184 476, 300 476 C 416 476, 498 568, 502 760 Z" fill="url(#suit)" stroke="#0DD3FF" stroke-opacity="0.48" stroke-width="2"/>
+    <path d="M 228 482 L 300 610 L 372 482" fill="none" stroke="#4ADE80" stroke-opacity="0.72" stroke-width="4" stroke-linecap="round"/>
+    <rect x="270" y="426" width="60" height="68" rx="26" fill="#DEE9F6" fill-opacity="0.22"/>
+    <path d="M 196 364 C 194 232, 238 186, 300 186 C 362 186, 406 232, 404 364 C 402 428, 378 468, 352 478 L 248 478 C 222 468, 198 428, 196 364 Z" fill="#0D1C2F" stroke="#0DD3FF" stroke-opacity="0.42" stroke-width="1.8"/>
+    <ellipse cx="300" cy="318" rx="80" ry="102" fill="#DEE9F6" fill-opacity="0.26"/>
+  </g>
+  <rect x="0" y="748" width="600" height="12" fill="#0DD3FF"/>
+  <rect x="44" y="48" width="76" height="6" rx="3" fill="#4ADE80" fill-opacity="0.82"/>
+</svg>

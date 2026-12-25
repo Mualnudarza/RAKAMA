@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="52%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="g" cx="72%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#g)"/>
+  <g fill="none" stroke="#0DD3FF" stroke-opacity="0.28" stroke-width="1.6">
+    <circle cx="590" cy="210" r="56"/>
+    <circle cx="590" cy="210" r="110" stroke-dasharray="6 8"/>
+    <circle cx="590" cy="210" r="168" stroke-opacity="0.18"/>
+    <line x1="422" y1="210" x2="758" y2="210" stroke-opacity="0.22"/>
+    <line x1="590" y1="42" x2="590" y2="378" stroke-opacity="0.22"/>
+  </g>
+  <g>
+    <circle cx="590" cy="210" r="16" fill="#0DD3FF" fill-opacity="0.82"/>
+    <circle cx="512" cy="132" r="8" fill="#0389FF"/>
+    <circle cx="668" cy="132" r="8" fill="#4ADE80"/>
+    <circle cx="668" cy="288" r="8" fill="#FFC220"/>
+    <circle cx="512" cy="288" r="8" fill="#DEE9F6"/>
+  </g>
+  <rect x="0" y="512" width="800" height="8" fill="#0DD3FF" fill-opacity="0.72"/>
+</svg>

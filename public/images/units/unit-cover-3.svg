@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#102136"/>
+  <rect x="520" y="-40" width="320" height="320" rx="40" transform="rotate(18 680 120)" fill="#FFC220" fill-opacity="0.14"/>
+  <rect x="460" y="210" width="260" height="260" rx="36" transform="rotate(-12 590 340)" fill="#FFFFFF" fill-opacity="0.06"/>
+  <rect x="56" y="56" width="56" height="6" rx="3" fill="#FFC220"/>
+  <text x="56" y="98" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#FFFFFF">CULINARY &amp; RETAIL</text>
+  <text x="56" y="126" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#DEE9F6" fill-opacity="0.72">RAKAMA Portfolio Unit</text>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" role="img" aria-label="Molecular research laboratory hexagonal lattice">
+  <defs>
+    <linearGradient id="f32-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="52%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#081C26"/>
+    </linearGradient>
+    <radialGradient id="f32-g1" cx="32%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f32-g2" cx="74%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="f32-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#0DD3FF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="f32-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="f32-panel2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" fill="url(#f32-bg)"/>
+  <rect width="600" height="500" fill="url(#f32-grid)"/>
+  <rect width="600" height="500" fill="url(#f32-g1)"/>
+  <rect width="600" height="500" fill="url(#f32-g2)"/>
+  <rect x="18" y="18" width="564" height="464" fill="none" stroke="#0DD3FF" stroke-opacity="0.14" stroke-width="1"/>
+  <g stroke="#0DD3FF" stroke-opacity="0.55" stroke-width="1.8" fill="none">
+    <path d="M18 42 V18 H42"/>
+    <path d="M558 18 H582 V42"/>
+    <path d="M18 458 V482 H42"/>
+    <path d="M558 482 H582 V458"/>
+  </g>
+  <g fill="none" stroke="#4ADE80" stroke-opacity="0.22" stroke-width="1.2">
+    <circle cx="300" cy="252" r="184"/>
+    <circle cx="300" cy="252" r="134" stroke="#0DD3FF" stroke-dasharray="6 9"/>
+  </g>
+  <g>
+    <line x1="300" y1="250" x2="194" y2="188" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="300" y1="250" x2="406" y2="188" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="300" y1="250" x2="194" y2="312" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="300" y1="250" x2="406" y2="312" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="300" y1="250" x2="300" y2="128" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="300" y1="250" x2="300" y2="372" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="2.2"/>
+  </g>
+  <g>
+    <polygon points="372.0,250.0 336.0,312.4 264.0,312.4 228.0,250.0 264.0,187.6 336.0,187.6" fill="#4ADE80" fill-opacity="0.17" stroke="#4ADE80" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="341.8,250.0 320.9,286.2 279.1,286.2 258.2,250.0 279.1,213.8 320.9,213.8" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="300" cy="250" r="10.1" fill="#4ADE80"/>
+    <polygon points="244.0,188.0 219.0,231.3 169.0,231.3 144.0,188.0 169.0,144.7 219.0,144.7" fill="#0DD3FF" fill-opacity="0.12" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="223.0,188.0 208.5,213.1 179.5,213.1 165.0,188.0 179.5,162.9 208.5,162.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="194" cy="188" r="7.0" fill="#0DD3FF"/>
+    <polygon points="456.0,188.0 431.0,231.3 381.0,231.3 356.0,188.0 381.0,144.7 431.0,144.7" fill="#0DD3FF" fill-opacity="0.12" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="435.0,188.0 420.5,213.1 391.5,213.1 377.0,188.0 391.5,162.9 420.5,162.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="406" cy="188" r="7.0" fill="#0DD3FF"/>
+    <polygon points="244.0,312.0 219.0,355.3 169.0,355.3 144.0,312.0 169.0,268.7 219.0,268.7" fill="#4ADE80" fill-opacity="0.10" stroke="#4ADE80" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="223.0,312.0 208.5,337.1 179.5,337.1 165.0,312.0 179.5,286.9 208.5,286.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="194" cy="312" r="7.0" fill="#4ADE80"/>
+    <polygon points="456.0,312.0 431.0,355.3 381.0,355.3 356.0,312.0 381.0,268.7 431.0,268.7" fill="#4ADE80" fill-opacity="0.10" stroke="#4ADE80" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="435.0,312.0 420.5,337.1 391.5,337.1 377.0,312.0 391.5,286.9 420.5,286.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="406" cy="312" r="7.0" fill="#4ADE80"/>
+    <polygon points="338.0,128.0 319.0,160.9 281.0,160.9 262.0,128.0 281.0,95.1 319.0,95.1" fill="#4ADE80" fill-opacity="0.14" stroke="#4ADE80" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="322.0,128.0 311.0,147.1 289.0,147.1 278.0,128.0 289.0,108.9 311.0,108.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="300" cy="128" r="5.3" fill="#4ADE80"/>
+    <polygon points="338.0,372.0 319.0,404.9 281.0,404.9 262.0,372.0 281.0,339.1 319.0,339.1" fill="#0DD3FF" fill-opacity="0.13" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1.8"/>
+    <polygon points="322.0,372.0 311.0,391.1 289.0,391.1 278.0,372.0 289.0,352.9 311.0,352.9" fill="none" stroke="#DEE9F6" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="300" cy="372" r="5.3" fill="#0DD3FF"/>
+  </g>
+  <rect x="18" y="476" width="564" height="6" fill="#0DD3FF" fill-opacity="0.72"/>
+</svg>

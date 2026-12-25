@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="Commercial Business Entity Architectural Illustration">
+  <defs>
+    <linearGradient id="ec-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="55%" stop-color="#E8F3FE"/>
+      <stop offset="100%" stop-color="#E1EFFD"/>
+    </linearGradient>
+    <radialGradient id="ec-glow-cyan" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ec-glow-blue" cx="22%" cy="82%" r="46%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ec-tower-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#17304D"/>
+    </linearGradient>
+    <linearGradient id="ec-tower-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0389FF"/>
+      <stop offset="100%" stop-color="#0265C2"/>
+    </linearGradient>
+    <linearGradient id="ec-tower-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="ec-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ec-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="700" fill="url(#ec-bg)"/>
+  <rect width="800" height="700" fill="url(#ec-glow-cyan)"/>
+  <rect width="800" height="700" fill="url(#ec-glow-blue)"/>
+
+  <!-- Subtle architectural blueprint grid -->
+  <g stroke="#0389FF" stroke-opacity="0.08" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="700"/>
+    <line x1="200" y1="0" x2="200" y2="700"/>
+    <line x1="320" y1="0" x2="320" y2="700"/>
+    <line x1="440" y1="0" x2="440" y2="700"/>
+    <line x1="560" y1="0" x2="560" y2="700"/>
+    <line x1="680" y1="0" x2="680" y2="700"/>
+    <line x1="0" y1="110" x2="800" y2="110"/>
+    <line x1="0" y1="220" x2="800" y2="220"/>
+    <line x1="0" y1="330" x2="800" y2="330"/>
+    <line x1="0" y1="440" x2="800" y2="440"/>
+    <line x1="0" y1="550" x2="800" y2="550"/>
+  </g>
+
+  <!-- Orbital precision rings -->
+  <g fill="none">
+    <circle cx="420" cy="340" r="245" stroke="#0389FF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <circle cx="420" cy="340" r="196" stroke="#0D1C2F" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 8"/>
+    <path d="M168 485 A 280 280 0 0 1 612 162" stroke="#0DD3FF" stroke-opacity="0.45" stroke-width="1.8"/>
+  </g>
+
+  <!-- Ground shadow ellipse -->
+  <ellipse cx="408" cy="558" rx="288" ry="26" fill="url(#ec-shadow)"/>
+
+  <!-- Background translucent glass slab -->
+  <g>
+    <polygon points="152,542 152,276 286,232 286,542" fill="#FFFFFF" fill-opacity="0.68" stroke="#0389FF" stroke-opacity="0.22" stroke-width="1.2"/>
+    <g stroke="#0389FF" stroke-opacity="0.18" stroke-width="1">
+      <line x1="152" y1="322" x2="286" y2="286"/>
+      <line x1="152" y1="368" x2="286" y2="338"/>
+      <line x1="152" y1="414" x2="286" y2="390"/>
+      <line x1="152" y1="460" x2="286" y2="442"/>
+      <line x1="152" y1="506" x2="286" y2="494"/>
+    </g>
+  </g>
+
+  <!-- Left corporate volume (#0D1C2F) -->
+  <g>
+    <polygon points="218,546 218,226 352,180 352,546" fill="url(#ec-tower-dark)"/>
+    <polygon points="352,546 352,180 398,200 398,546" fill="#0A1524"/>
+    <!-- Window mullions -->
+    <g stroke="#0DD3FF" stroke-opacity="0.28" stroke-width="1.5">
+      <line x1="240" y1="258" x2="332" y2="226"/>
+      <line x1="240" y1="298" x2="332" y2="269"/>
+      <line x1="240" y1="338" x2="332" y2="312"/>
+      <line x1="240" y1="378" x2="332" y2="355"/>
+      <line x1="240" y1="418" x2="332" y2="398"/>
+      <line x1="240" y1="458" x2="332" y2="441"/>
+      <line x1="240" y1="498" x2="332" y2="484"/>
+    </g>
+    <line x1="218" y1="226" x2="352" y2="180" stroke="#0DD3FF" stroke-opacity="0.8" stroke-width="2.2"/>
+    <line x1="352" y1="180" x2="352" y2="546" stroke="#0DD3FF" stroke-opacity="0.32" stroke-width="1.2"/>
+    <!-- Accent vertical ribbon -->
+    <rect x="292" y="232" width="12" height="314" fill="#0389FF" fill-opacity="0.82"/>
+  </g>
+
+  <!-- Central flagship commercial tower (#0389FF) -->
+  <g>
+    <polygon points="376,552 376,128 536,84 536,552" fill="url(#ec-tower-blue)"/>
+    <polygon points="536,552 536,84 584,112 584,552" fill="#0D1C2F" fill-opacity="0.88"/>
+    <!-- Diagonal specular glass reflection -->
+    <polygon points="402,121 446,109 506,552 456,552" fill="url(#ec-glass)" opacity="0.35"/>
+    <!-- Architectural curtain grid -->
+    <g stroke="#E1EFFD" stroke-opacity="0.34" stroke-width="1.2">
+      <line x1="376" y1="184" x2="536" y2="148"/>
+      <line x1="376" y1="238" x2="536" y2="208"/>
+      <line x1="376" y1="292" x2="536" y2="268"/>
+      <line x1="376" y1="346" x2="536" y2="328"/>
+      <line x1="376" y1="400" x2="536" y2="388"/>
+      <line x1="376" y1="454" x2="536" y2="448"/>
+      <line x1="376" y1="508" x2="536" y2="508"/>
+      <line x1="428" y1="114" x2="428" y2="552"/>
+      <line x1="482" y1="99" x2="482" y2="552"/>
+    </g>
+    <!-- Right side subtle horizontal louvers -->
+    <g stroke="#0DD3FF" stroke-opacity="0.28" stroke-width="1">
+      <line x1="542" y1="168" x2="578" y2="186"/>
+      <line x1="542" y1="226" x2="578" y2="241"/>
+      <line x1="542" y1="284" x2="578" y2="296"/>
+      <line x1="542" y1="342" x2="578" y2="351"/>
+      <line x1="542" y1="400" x2="578" y2="406"/>
+      <line x1="542" y1="458" x2="578" y2="461"/>
+    </g>
+    <line x1="376" y1="128" x2="536" y2="84" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2"/>
+  </g>
+
+  <!-- Right ascending cyan pavilion (#0DD3FF) -->
+  <g>
+    <polygon points="558,548 558,312 664,274 664,548" fill="url(#ec-tower-cyan)"/>
+    <polygon points="664,548 664,274 696,294 696,548" fill="#0389FF"/>
+    <g stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.2">
+      <line x1="558" y1="358" x2="664" y2="326"/>
+      <line x1="558" y1="404" x2="664" y2="378"/>
+      <line x1="558" y1="450" x2="664" y2="430"/>
+      <line x1="558" y1="496" x2="664" y2="482"/>
+    </g>
+  </g>
+
+  <!-- Connecting corporate skybridge -->
+  <g>
+    <polygon points="338,342 406,326 406,358 338,374" fill="#FFFFFF" stroke="#0D1C2F" stroke-opacity="0.16" stroke-width="1.2"/>
+    <line x1="344" y1="358" x2="400" y2="344" stroke="#0389FF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Clean geometric floating card elements (no text) -->
+  <g>
+    <!-- Top-left metric frame -->
+    <rect x="86" y="132" width="166" height="84" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#0389FF" stroke-opacity="0.2" stroke-width="1.2"/>
+    <rect x="108" y="154" width="44" height="8" rx="4" fill="#0D1C2F"/>
+    <rect x="108" y="170" width="84" height="6" rx="3" fill="#0389FF" fill-opacity="0.35"/>
+    <rect x="108" y="190" width="22" height="10" rx="3" fill="#0DD3FF"/>
+    <rect x="138" y="182" width="22" height="18" rx="3" fill="#0389FF"/>
+    <rect x="168" y="172" width="22" height="28" rx="3" fill="#0D1C2F"/>
+    <rect x="198" y="160" width="28" height="40" rx="3" fill="#0389FF" fill-opacity="0.9"/>
+
+    <!-- Top-right trend badge -->
+    <rect x="598" y="118" width="124" height="68" rx="14" fill="#0D1C2F" fill-opacity="0.96"/>
+    <polyline points="620,164 642,150 662,156 686,134 702,138" fill="none" stroke="#0DD3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="686" cy="134" r="4.5" fill="#0389FF" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+
+  <!-- Crisp geometric node connections -->
+  <g fill="none" stroke="#0389FF" stroke-opacity="0.48" stroke-width="1.4" stroke-dasharray="4 5">
+    <path d="M252 174 L376 174"/>
+    <path d="M536 146 L598 146"/>
+  </g>
+  <g>
+    <circle cx="376" cy="128" r="5" fill="#0DD3FF" stroke="#0D1C2F" stroke-width="1.5"/>
+    <circle cx="536" cy="84" r="6" fill="#0389FF" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="218" cy="226" r="4.5" fill="#0DD3FF"/>
+    <circle cx="664" cy="274" r="4.5" fill="#0D1C2F"/>
+  </g>
+
+  <!-- Ground architectural datum line -->
+  <g>
+    <rect x="86" y="546" width="628" height="12" rx="6" fill="#0D1C2F"/>
+    <rect x="86" y="546" width="214" height="12" rx="6" fill="#0389FF"/>
+    <rect x="278" y="546" width="84" height="12" rx="6" fill="#0DD3FF"/>
+  </g>
+  <g>
+    <rect x="128" y="582" width="128" height="6" rx="3" fill="#0D1C2F" fill-opacity="0.16"/>
+    <rect x="268" y="582" width="54" height="6" rx="3" fill="#0389FF" fill-opacity="0.45"/>
+    <rect x="334" y="582" width="28" height="6" rx="3" fill="#0DD3FF" fill-opacity="0.7"/>
+  </g>
+</svg>

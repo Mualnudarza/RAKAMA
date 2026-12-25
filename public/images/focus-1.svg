@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="f1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F"/>
+      <stop offset="60%" stop-color="#050E1A"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="f1-glow" cx="72%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#0DD3FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="f1-pillar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="f1-pillar-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="f1-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEE9F6" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#f1-bg)"/>
+  <rect width="640" height="400" fill="url(#f1-grid)"/>
+  <rect width="640" height="400" fill="url(#f1-glow)"/>
+
+  <!-- Precision governance compass rings -->
+  <g fill="none" stroke="#0389FF" stroke-opacity="0.16" stroke-width="1.2">
+    <circle cx="430" cy="186" r="108"/>
+    <circle cx="430" cy="186" r="154" stroke-dasharray="8 8"/>
+    <circle cx="430" cy="186" r="204" stroke-opacity="0.09"/>
+  </g>
+
+  <!-- Abstract architectural alignment axes -->
+  <g stroke="#DEE9F6" stroke-opacity="0.1" stroke-width="1">
+    <line x1="60" y1="316" x2="580" y2="316"/>
+    <line x1="430" y1="26" x2="430" y2="370"/>
+  </g>
+
+  <!-- Strategic governance modular pillars (ascending order) -->
+  <g>
+    <!-- Pillar 1 -->
+    <polygon points="106,316 106,246 154,246 154,316" fill="#102136" stroke="#0389FF" stroke-opacity="0.32" stroke-width="1"/>
+    <polygon points="154,316 154,246 172,236 172,306" fill="#0D1C2F" stroke="#0389FF" stroke-opacity="0.2" stroke-width="1"/>
+    <polygon points="106,246 124,236 172,236 154,246" fill="#0389FF" fill-opacity="0.32"/>
+
+    <!-- Pillar 2 -->
+    <polygon points="196,316 196,204 244,204 244,316" fill="#102136" stroke="#0389FF" stroke-opacity="0.44" stroke-width="1"/>
+    <polygon points="244,316 244,204 262,194 262,306" fill="#0D1C2F" stroke="#0389FF" stroke-opacity="0.24" stroke-width="1"/>
+    <polygon points="196,204 214,194 262,194 244,204" fill="#0389FF" fill-opacity="0.45"/>
+
+    <!-- Pillar 3 -->
+    <polygon points="286,316 286,162 334,162 334,316" fill="url(#f1-pillar)" stroke="#0389FF" stroke-opacity="0.62" stroke-width="1.2"/>
+    <polygon points="334,316 334,162 352,152 352,306" fill="url(#f1-pillar-side)"/>
+    <polygon points="286,162 304,152 352,152 334,162" fill="#0DD3FF" fill-opacity="0.55"/>
+
+    <!-- Pillar 4 (Keystone governance spire) -->
+    <polygon points="376,316 376,104 424,104 424,316" fill="url(#f1-pillar)" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1.4"/>
+    <polygon points="424,316 424,104 442,94 442,306" fill="url(#f1-pillar-side)"/>
+    <polygon points="376,104 394,94 442,94 424,104" fill="#DEE9F6" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Strategic glass card frame floating right -->
+  <g>
+    <rect x="468" y="138" width="114" height="132" rx="10" fill="#102136" fill-opacity="0.72" stroke="#0389FF" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="486" y="160" width="52" height="6" rx="3" fill="#0DD3FF" fill-opacity="0.85"/>
+    <rect x="486" y="178" width="78" height="4" rx="2" fill="#DEE9F6" fill-opacity="0.32"/>
+    <rect x="486" y="190" width="66" height="4" rx="2" fill="#DEE9F6" fill-opacity="0.24"/>
+    <line x1="486" y1="210" x2="564" y2="210" stroke="#DEE9F6" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="486" y="226" width="22" height="24" rx="3" fill="#0389FF" fill-opacity="0.55"/>
+    <rect x="514" y="218" width="22" height="32" rx="3" fill="#0DD3FF" fill-opacity="0.6"/>
+    <rect x="542" y="210" width="22" height="40" rx="3" fill="#DEE9F6" fill-opacity="0.48"/>
+  </g>
+
+  <!-- Strategic trajectory curve & alignment nodes -->
+  <polyline points="130,224 220,182 310,140 400,82 525,118" fill="none" stroke="#0DD3FF" stroke-width="2" stroke-opacity="0.85"/>
+  <g>
+    <circle cx="130" cy="224" r="4" fill="#050E1A" stroke="#0389FF" stroke-width="2"/>
+    <circle cx="220" cy="182" r="4" fill="#050E1A" stroke="#0389FF" stroke-width="2"/>
+    <circle cx="310" cy="140" r="4.5" fill="#050E1A" stroke="#0DD3FF" stroke-width="2"/>
+    <circle cx="400" cy="82" r="5.5" fill="#0389FF" stroke="#DEE9F6" stroke-width="2"/>
+    <circle cx="525" cy="118" r="4" fill="#0DD3FF" stroke="#050E1A" stroke-width="1.5"/>
+  </g>
+
+  <!-- Accent structural rule -->
+  <rect x="0" y="394" width="640" height="6" fill="#0389FF" fill-opacity="0.68"/>
+</svg>

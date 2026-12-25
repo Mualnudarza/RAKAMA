@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420" role="img" aria-label="Ilustrasi arsitektural tata kelola RAKAMA">
+  <defs>
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="52%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="ambientRight" cx="79%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0389FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientLower" cx="62%" cy="94%" r="36%">
+      <stop offset="0%" stop-color="#DEE9F6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#DEE9F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102136" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="pillarFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DEE9F6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#0389FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DEE9F6" stop-opacity="0.18"/>
+    </linearGradient>
+    <pattern id="gridFine" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEE9F6" stroke-opacity="0.045" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="gridMajor" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M 160 0 L 0 0 0 160" fill="none" stroke="#DEE9F6" stroke-opacity="0.085" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#bgBase)"/>
+  <rect width="1600" height="420" fill="url(#gridFine)"/>
+  <rect width="1600" height="420" fill="url(#gridMajor)"/>
+  <rect width="1600" height="420" fill="url(#ambientRight)"/>
+  <rect width="1600" height="420" fill="url(#ambientLower)"/>
+
+  <!-- Calm architectural horizon datum lines -->
+  <g fill="none" stroke="#DEE9F6" stroke-opacity="0.09" stroke-width="1">
+    <line x1="0" y1="84" x2="1600" y2="84"/>
+    <line x1="0" y1="336" x2="1600" y2="336"/>
+    <line x1="0" y1="210" x2="720" y2="210" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- Subtle left-side calibration ticks keeping hero text area serene -->
+  <g stroke="#DEE9F6" stroke-opacity="0.12" stroke-width="1">
+    <line x1="80" y1="80" x2="80" y2="88"/>
+    <line x1="240" y1="80" x2="240" y2="88"/>
+    <line x1="400" y1="80" x2="400" y2="88"/>
+    <line x1="80" y1="332" x2="80" y2="340"/>
+    <line x1="240" y1="332" x2="240" y2="340"/>
+    <line x1="400" y1="332" x2="400" y2="340"/>
+  </g>
+
+  <!-- Background institutional pillars (quiet architectural rhythm) -->
+  <g>
+    <rect x="880" y="136" width="56" height="284" fill="url(#pillarFill)" stroke="#DEE9F6" stroke-opacity="0.08" stroke-width="1"/>
+    <rect x="960" y="88" width="56" height="332" fill="url(#pillarFill)" stroke="#DEE9F6" stroke-opacity="0.1" stroke-width="1"/>
+    <rect x="1040" y="116" width="56" height="304" fill="url(#pillarFill)" stroke="#0389FF" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="1424" y="102" width="56" height="318" fill="url(#pillarFill)" stroke="#DEE9F6" stroke-opacity="0.08" stroke-width="1"/>
+    <rect x="1504" y="148" width="56" height="272" fill="url(#pillarFill)" stroke="#DEE9F6" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <!-- Concentric precision alignment arcs -->
+  <g fill="none">
+    <circle cx="1264" cy="210" r="154" stroke="#DEE9F6" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="1264" cy="210" r="228" stroke="#DEE9F6" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 10"/>
+    <circle cx="1264" cy="210" r="306" stroke="#DEE9F6" stroke-opacity="0.055" stroke-width="1"/>
+    <path d="M 1110 210 A 154 154 0 0 1 1264 56" stroke="#0389FF" stroke-opacity="0.58" stroke-width="1.6"/>
+    <path d="M 1418 210 A 154 154 0 0 1 1264 364" stroke="#0389FF" stroke-opacity="0.34" stroke-width="1.2"/>
+  </g>
+
+  <!-- Layered governance folio planes (abstract charter & SOP stack) -->
+  <g>
+    <!-- Back folio sheet -->
+    <rect x="1182" y="64" width="214" height="278" rx="4" fill="#0D1C2F" fill-opacity="0.72" stroke="#DEE9F6" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Middle folio sheet -->
+    <rect x="1152" y="84" width="214" height="278" rx="4" fill="#102136" fill-opacity="0.82" stroke="#DEE9F6" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Primary front folio sheet -->
+    <rect x="1122" y="104" width="214" height="278" rx="4" fill="url(#planeGrad)" stroke="#0389FF" stroke-opacity="0.58" stroke-width="1.2"/>
+    <!-- Top accent bar on front folio -->
+    <rect x="1122" y="104" width="214" height="6" rx="2" fill="#0389FF" fill-opacity="0.82"/>
+  </g>
+
+  <!-- Abstract geometric wireframe lines inside primary folio (no text) -->
+  <g>
+    <rect x="1148" y="132" width="68" height="7" rx="2" fill="#DEE9F6" fill-opacity="0.48"/>
+    <rect x="1148" y="148" width="112" height="4" rx="2" fill="#DEE9F6" fill-opacity="0.18"/>
+
+    <!-- Structural 3-column lane schematic -->
+    <rect x="1148" y="172" width="162" height="148" rx="2" fill="none" stroke="#DEE9F6" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="1202" y1="172" x2="1202" y2="320" stroke="#DEE9F6" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="1256" y1="172" x2="1256" y2="320" stroke="#DEE9F6" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="1148" y1="192" x2="1310" y2="192" stroke="#0389FF" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Mini abstract process nodes inside folio -->
+    <rect x="1158" y="206" width="34" height="12" rx="6" fill="#0389FF" fill-opacity="0.72"/>
+    <rect x="1212" y="206" width="34" height="12" rx="2" fill="#DEE9F6" fill-opacity="0.16" stroke="#DEE9F6" stroke-opacity="0.38" stroke-width="0.9"/>
+    <line x1="1192" y1="212" x2="1212" y2="212" stroke="#0389FF" stroke-opacity="0.75" stroke-width="1"/>
+
+    <polygon points="1229,236 1246,249 1229,262 1212,249" fill="#0389FF" fill-opacity="0.24" stroke="#0389FF" stroke-opacity="0.82" stroke-width="1"/>
+    <line x1="1229" y1="218" x2="1229" y2="236" stroke="#DEE9F6" stroke-opacity="0.45" stroke-width="1"/>
+
+    <rect x="1266" y="243" width="34" height="12" rx="2" fill="#DEE9F6" fill-opacity="0.16" stroke="#DEE9F6" stroke-opacity="0.38" stroke-width="0.9"/>
+    <line x1="1246" y1="249" x2="1266" y2="249" stroke="#0389FF" stroke-opacity="0.75" stroke-width="1"/>
+
+    <rect x="1266" y="280" width="34" height="12" rx="2" fill="#DEE9F6" fill-opacity="0.14" stroke="#DEE9F6" stroke-opacity="0.32" stroke-width="0.9"/>
+    <rect x="1212" y="280" width="34" height="12" rx="2" fill="#DEE9F6" fill-opacity="0.14" stroke="#DEE9F6" stroke-opacity="0.32" stroke-width="0.9"/>
+    <rect x="1158" y="280" width="34" height="12" rx="6" fill="#DEE9F6" fill-opacity="0.52"/>
+    <line x1="1283" y1="255" x2="1283" y2="280" stroke="#DEE9F6" stroke-opacity="0.42" stroke-width="1"/>
+    <line x1="1266" y1="286" x2="1246" y2="286" stroke="#DEE9F6" stroke-opacity="0.42" stroke-width="1"/>
+    <line x1="1212" y1="286" x2="1192" y2="286" stroke="#0389FF" stroke-opacity="0.75" stroke-width="1"/>
+
+    <!-- Footer datum marks on folio -->
+    <rect x="1148" y="338" width="96" height="4" rx="2" fill="#DEE9F6" fill-opacity="0.16"/>
+    <rect x="1284" y="338" width="26" height="4" rx="2" fill="#0389FF" fill-opacity="0.52"/>
+  </g>
+
+  <!-- Crisp orthogonal routing connectors from left horizon to folio -->
+  <g fill="none" stroke-linecap="square">
+    <path d="M 610 296 L 780 296 L 840 248 L 1122 248" stroke="#0389FF" stroke-opacity="0.48" stroke-width="1.4"/>
+    <path d="M 720 164 L 916 164 L 964 138 L 1122 138" stroke="#DEE9F6" stroke-opacity="0.22" stroke-width="1"/>
+    <path d="M 1336 212 L 1468 212 L 1520 164 L 1600 164" stroke="#0389FF" stroke-opacity="0.4" stroke-width="1.2"/>
+    <path d="M 1396 300 L 1600 300" stroke="#DEE9F6" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Vertical alignment guide ray -->
+  <rect x="1067" y="42" width="1.4" height="378" fill="url(#accentVert)"/>
+
+  <!-- Precision architectural nodes -->
+  <g>
+    <circle cx="780" cy="296" r="3.5" fill="#050E1A" stroke="#0389FF" stroke-width="1.5"/>
+    <circle cx="840" cy="248" r="3" fill="#0389FF"/>
+    <circle cx="916" cy="164" r="3" fill="#050E1A" stroke="#DEE9F6" stroke-opacity="0.6" stroke-width="1.2"/>
+    <circle cx="1068" cy="248" r="4" fill="#0389FF"/>
+    <circle cx="1068" cy="138" r="3" fill="#DEE9F6" fill-opacity="0.72"/>
+    <circle cx="1468" cy="212" r="3.5" fill="#050E1A" stroke="#0389FF" stroke-width="1.4"/>
+    <circle cx="1520" cy="164" r="2.8" fill="#DEE9F6" fill-opacity="0.68"/>
+  </g>
+
+  <!-- Subtle bottom corner geometric crosshair -->
+  <g stroke="#DEE9F6" stroke-opacity="0.26" stroke-width="1">
+    <line x1="1548" y1="376" x2="1568" y2="376"/>
+    <line x1="1558" y1="366" x2="1558" y2="386"/>
+  </g>
+
+  <!-- Crisp bottom precision rail -->
+  <rect x="0" y="415" width="1600" height="5" fill="url(#bottomRail)"/>
+</svg>

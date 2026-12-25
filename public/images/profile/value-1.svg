@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="58%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="g" cx="76%" cy="28%" r="54%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DEE9F6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#grid)"/>
+  <rect width="800" height="520" fill="url(#g)"/>
+  <path d="M 590 112 L 694 150 L 694 252 C 694 334, 638 386, 590 408 C 542 386, 486 334, 486 252 L 486 150 Z" fill="#102136" fill-opacity="0.72" stroke="#0389FF" stroke-opacity="0.58" stroke-width="2.5"/>
+  <path d="M 590 156 L 656 180 L 656 248 C 656 306, 620 342, 590 358 C 560 342, 524 306, 524 248 L 524 180 Z" fill="#0389FF" fill-opacity="0.16" stroke="#0DD3FF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="0" y="512" width="800" height="8" fill="#0389FF" fill-opacity="0.72"/>
+</svg>

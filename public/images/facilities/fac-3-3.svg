@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" role="img" aria-label="Diagnostic laboratory wing with biosignal waveform">
+  <defs>
+    <linearGradient id="f33-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="52%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#081C26"/>
+    </linearGradient>
+    <radialGradient id="f33-g1" cx="22%" cy="64%" r="50%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f33-g2" cx="78%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="f33-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#4ADE80" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="f33-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="f33-panel2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" fill="url(#f33-bg)"/>
+  <rect width="600" height="500" fill="url(#f33-grid)"/>
+  <rect width="600" height="500" fill="url(#f33-g1)"/>
+  <rect width="600" height="500" fill="url(#f33-g2)"/>
+  <rect x="18" y="18" width="564" height="464" fill="none" stroke="#4ADE80" stroke-opacity="0.14" stroke-width="1"/>
+  <g stroke="#4ADE80" stroke-opacity="0.55" stroke-width="1.8" fill="none">
+    <path d="M18 42 V18 H42"/>
+    <path d="M558 18 H582 V42"/>
+    <path d="M18 458 V482 H42"/>
+    <path d="M558 482 H582 V458"/>
+  </g>
+  <g fill="#0A1E2C" stroke="#0DD3FF" stroke-opacity="0.28" stroke-width="1.2">
+    <rect x="52" y="76" width="146" height="348" rx="8"/>
+    <rect x="220" y="58" width="160" height="384" rx="8"/>
+    <rect x="402" y="76" width="146" height="348" rx="8"/>
+  </g>
+  <g fill="none">
+    <circle cx="300" cy="250" r="142" stroke="#4ADE80" stroke-opacity="0.22" stroke-width="1.2"/>
+    <circle cx="300" cy="250" r="98" stroke="#0DD3FF" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="5 7"/>
+    <line x1="300" y1="90" x2="300" y2="410" stroke="#0DD3FF" stroke-opacity="0.16" stroke-width="1"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 32 256 H 134 L 154 228 L 174 282 L 194 256 H 244 L 266 256 L 282 140 L 306 364 L 326 218 L 344 256 H 410 L 434 210 L 456 276 L 478 256 H 568" stroke="#4ADE80" stroke-opacity="0.26" stroke-width="9"/>
+    <path d="M 32 256 H 134 L 154 228 L 174 282 L 194 256 H 244 L 266 256 L 282 140 L 306 364 L 326 218 L 344 256 H 410 L 434 210 L 456 276 L 478 256 H 568" stroke="#4ADE80" stroke-opacity="0.95" stroke-width="2.8"/>
+    <path d="M 32 318 Q 116 278 200 318 T 368 318 T 568 318" stroke="#0DD3FF" stroke-opacity="0.58" stroke-width="2"/>
+  </g>
+  <g>
+    <circle cx="282" cy="140" r="6" fill="#4ADE80"/>
+    <circle cx="306" cy="364" r="6" fill="#0DD3FF"/>
+    <circle cx="434" cy="210" r="5" fill="#4ADE80"/>
+  </g>
+  <rect x="18" y="476" width="564" height="6" fill="#4ADE80" fill-opacity="0.72"/>
+</svg>

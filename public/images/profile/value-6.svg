@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="56%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="76%" cy="28%" r="50%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="28%" cy="76%" r="44%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#g1)"/>
+  <rect width="800" height="520" fill="url(#g2)"/>
+  <g fill="#102136" fill-opacity="0.76" stroke-width="2">
+    <polygon points="560,96 632,138 632,222 560,264 488,222 488,138" stroke="#0DD3FF" stroke-opacity="0.52"/>
+    <polygon points="632,222 704,264 704,348 632,390 560,348 560,264" stroke="#4ADE80" stroke-opacity="0.52"/>
+    <polygon points="488,222 560,264 560,348 488,390 416,348 416,264" stroke="#FFC220" stroke-opacity="0.52"/>
+  </g>
+  <g>
+    <circle cx="560" cy="180" r="11" fill="#0DD3FF"/>
+    <circle cx="632" cy="306" r="11" fill="#4ADE80"/>
+    <circle cx="488" cy="306" r="11" fill="#FFC220"/>
+  </g>
+  <rect x="0" y="512" width="800" height="8" fill="#4ADE80" fill-opacity="0.72"/>
+</svg>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="Operational and Production Facility Atmospheric Illustration">
+  <defs>
+    <linearGradient id="en-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="56%" stop-color="#0B192B"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="en-glow-blue" cx="72%" cy="24%" r="54%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="en-glow-cyan" cx="24%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="en-hull" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16304E"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="en-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#0389FF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="en-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0DD3FF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="en-bottom-scrim" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#050E1A" stop-opacity="0.98"/>
+      <stop offset="32%" stop-color="#050E1A" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#050E1A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="700" fill="url(#en-bg)"/>
+  <rect width="800" height="700" fill="url(#en-glow-blue)"/>
+  <rect width="800" height="700" fill="url(#en-glow-cyan)"/>
+
+  <!-- Atmospheric horizon perspective grid (upper zone) -->
+  <g stroke="#DEE9F6" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="88" x2="800" y2="88"/>
+    <line x1="0" y1="168" x2="800" y2="168"/>
+    <line x1="0" y1="248" x2="800" y2="248"/>
+    <line x1="0" y1="328" x2="800" y2="328"/>
+    <line x1="0" y1="408" x2="800" y2="408"/>
+    <line x1="120" y1="0" x2="120" y2="450"/>
+    <line x1="260" y1="0" x2="260" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="540" y1="0" x2="540" y2="450"/>
+    <line x1="680" y1="0" x2="680" y2="450"/>
+  </g>
+
+  <!-- Overhead radial telemetry arcs -->
+  <g fill="none">
+    <circle cx="556" cy="146" r="142" stroke="#0389FF" stroke-opacity="0.18" stroke-width="1.2"/>
+    <circle cx="556" cy="146" r="204" stroke="#0DD3FF" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="6 10"/>
+  </g>
+
+  <!-- Background storage silos / vertical processing towers -->
+  <g>
+    <rect x="572" y="132" width="44" height="278" rx="8" fill="url(#en-hull)" stroke="#0389FF" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="630" y="96" width="52" height="314" rx="8" fill="url(#en-hull)" stroke="#0DD3FF" stroke-opacity="0.48" stroke-width="1.2"/>
+    <rect x="698" y="156" width="40" height="254" rx="8" fill="url(#en-hull)" stroke="#0389FF" stroke-opacity="0.34" stroke-width="1.2"/>
+    <!-- Vertical glow strips -->
+    <rect x="590" y="152" width="6" height="218" rx="3" fill="#0389FF" fill-opacity="0.52"/>
+    <rect x="652" y="118" width="6" height="252" rx="3" fill="#0DD3FF" fill-opacity="0.65"/>
+    <rect x="715" y="176" width="5" height="196" rx="2.5" fill="#0389FF" fill-opacity="0.42"/>
+    <!-- Silo top rings -->
+    <line x1="572" y1="184" x2="616" y2="184" stroke="#0DD3FF" stroke-opacity="0.32" stroke-width="1.4"/>
+    <line x1="630" y1="160" x2="682" y2="160" stroke="#0DD3FF" stroke-opacity="0.38" stroke-width="1.4"/>
+    <line x1="630" y1="224" x2="682" y2="224" stroke="#0389FF" stroke-opacity="0.28" stroke-width="1.2"/>
+  </g>
+
+  <!-- Main sawtooth industrial production hall -->
+  <g>
+    <polygon points="74,412 74,232 198,176 198,236 322,176 322,236 446,176 446,236 534,198 534,412" fill="url(#en-hull)" stroke="#0389FF" stroke-opacity="0.54" stroke-width="1.6"/>
+    <!-- Illuminated northlight sawtooth glazing -->
+    <polygon points="198,176 198,236 130,236" fill="url(#en-glass)"/>
+    <polygon points="322,176 322,236 254,236" fill="url(#en-glass)"/>
+    <polygon points="446,176 446,236 378,236" fill="url(#en-glass)"/>
+    <line x1="74" y1="232" x2="198" y2="176" stroke="#0DD3FF" stroke-opacity="0.86" stroke-width="2"/>
+    <line x1="198" y1="176" x2="322" y2="236" stroke="#0389FF" stroke-opacity="0.5" stroke-width="1.2"/>
+    <line x1="198" y1="236" x2="322" y2="176" stroke="#0DD3FF" stroke-opacity="0.86" stroke-width="2"/>
+    <line x1="322" y1="236" x2="446" y2="176" stroke="#0DD3FF" stroke-opacity="0.86" stroke-width="2"/>
+
+    <!-- Structural truss bays -->
+    <g stroke="#DEE9F6" stroke-opacity="0.14" stroke-width="1">
+      <line x1="198" y1="236" x2="198" y2="412"/>
+      <line x1="322" y1="236" x2="322" y2="412"/>
+      <line x1="446" y1="236" x2="446" y2="412"/>
+      <line x1="74" y1="294" x2="534" y2="294"/>
+      <line x1="74" y1="354" x2="534" y2="354"/>
+    </g>
+
+    <!-- Illuminated operational bays -->
+    <rect x="104" y="312" width="66" height="82" rx="6" fill="#0389FF" fill-opacity="0.16" stroke="#0DD3FF" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="228" y="312" width="66" height="82" rx="6" fill="#0389FF" fill-opacity="0.22" stroke="#0DD3FF" stroke-opacity="0.62" stroke-width="1.2"/>
+    <rect x="352" y="312" width="66" height="82" rx="6" fill="#0389FF" fill-opacity="0.18" stroke="#0DD3FF" stroke-opacity="0.56" stroke-width="1.2"/>
+    <!-- Internal precision equipment silhouettes -->
+    <rect x="116" y="352" width="42" height="30" rx="4" fill="#0DD3FF" fill-opacity="0.28"/>
+    <rect x="240" y="338" width="42" height="44" rx="4" fill="#0389FF" fill-opacity="0.46"/>
+    <rect x="364" y="346" width="42" height="36" rx="4" fill="#0DD3FF" fill-opacity="0.34"/>
+  </g>
+
+  <!-- Overhead pipework / transfer gantry connecting hall and silos -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M518 258 L572 258 L572 288 L630 288" stroke="#0DD3FF" stroke-opacity="0.72" stroke-width="4"/>
+    <path d="M518 274 L630 274" stroke="#0389FF" stroke-opacity="0.55" stroke-width="2.5"/>
+    <path d="M466 322 L736 322" stroke="#0DD3FF" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="10 8"/>
+  </g>
+
+  <!-- Foreground gantry frame beam -->
+  <rect x="44" y="408" width="712" height="10" rx="5" fill="#0D1C2F" stroke="#0389FF" stroke-opacity="0.42" stroke-width="1"/>
+  <rect x="44" y="408" width="712" height="4" rx="2" fill="url(#en-beam)"/>
+
+  <!-- Telemetry status nodes -->
+  <g>
+    <circle cx="198" cy="176" r="4" fill="#0DD3FF"/>
+    <circle cx="322" cy="176" r="4" fill="#0DD3FF"/>
+    <circle cx="446" cy="176" r="4" fill="#0DD3FF"/>
+    <circle cx="655" cy="96" r="5" fill="#0389FF" stroke="#0DD3FF" stroke-width="1.5"/>
+    <circle cx="572" cy="258" r="3.5" fill="#0DD3FF"/>
+  </g>
+
+  <!-- Clean spacious dark lower area for white caption overlay card -->
+  <rect width="800" height="700" fill="url(#en-bottom-scrim)"/>
+  <line x1="0" y1="452" x2="800" y2="452" stroke="#0389FF" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Minimal right-side ambient accent far from bottom-left caption card -->
+  <g fill-opacity="0.26">
+    <rect x="642" y="618" width="78" height="4" rx="2" fill="#0389FF"/>
+    <rect x="730" y="618" width="26" height="4" rx="2" fill="#0DD3FF"/>
+  </g>
+</svg>

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 891" width="630" height="891" role="img" aria-label="Diagram alir SOP-LYN-04 Penanganan Pengaduan dan Mitra">
+  <defs>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0D1C2F"/>
+    </marker>
+    <marker id="arrowDash" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#52525B"/>
+    </marker>
+  </defs>
+
+  <!-- A4 Paper Sheet Background & Outer Border -->
+  <rect x="0.5" y="0.5" width="629" height="890" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="0" y="0" width="630" height="6" fill="#0D1C2F"/>
+  <rect x="0" y="0" width="136" height="6" fill="#0389FF"/>
+
+  <!-- Kop Dokumen Header Block -->
+  <g font-family="Roboto, Arial, sans-serif">
+    <rect x="27" y="22" width="576" height="84" fill="#FFFFFF" stroke="#0D1C2F" stroke-width="1.2"/>
+    <line x1="147" y1="22" x2="147" y2="106" stroke="#0D1C2F" stroke-width="1"/>
+    <line x1="443" y1="22" x2="443" y2="106" stroke="#0D1C2F" stroke-width="1"/>
+
+    <!-- Brand Cell -->
+    <rect x="44" y="42" width="28" height="28" rx="5" fill="#0D1C2F"/>
+    <path d="M51 62V50h6.6c2.8 0 4.5 1.4 4.5 3.8 0 1.7-1 3-2.5 3.5L63 62h-3.4l-2.6-3.9h-2.7V62H51zm3.3-6.2h3.1c1.3 0 2-.6 2-1.6s-.7-1.6-2-1.6h-3.1v3.2z" fill="#FFFFFF"/>
+    <rect x="63" y="59" width="4" height="4" rx="0.8" fill="#0389FF"/>
+    <text x="79" y="55" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#0D1C2F">RAKAMA</text>
+    <text x="79" y="66" font-size="6.4" font-weight="600" letter-spacing="0.7" fill="#52525B">TATA KELOLA</text>
+    <text x="87" y="92" font-size="6.5" text-anchor="middle" fill="#71717A" letter-spacing="0.4">DOKUMEN EKSTERNAL</text>
+
+    <!-- Title Cell -->
+    <text x="295" y="43" font-size="8" font-weight="700" text-anchor="middle" letter-spacing="1.1" fill="#0389FF">STANDAR OPERASIONAL PROSEDUR</text>
+    <text x="295" y="64" font-size="13.5" font-weight="700" text-anchor="middle" fill="#0D1C2F">Penanganan Pengaduan &amp; Mitra</text>
+    <line x1="175" y1="74" x2="415" y2="74" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="295" y="90" font-size="8.2" text-anchor="middle" fill="#52525B">Alur Registrasi Tiket, Verifikasi Fakta, Tindak Lanjut &amp; Umpan Balik</text>
+
+    <!-- Metadata Grid Cell -->
+    <line x1="443" y1="50" x2="603" y2="50" stroke="#E4E4E7" stroke-width="1"/>
+    <line x1="443" y1="78" x2="603" y2="78" stroke="#E4E4E7" stroke-width="1"/>
+    <line x1="507" y1="22" x2="507" y2="106" stroke="#E4E4E7" stroke-width="1"/>
+
+    <text x="452" y="39" font-size="7.2" font-weight="600" fill="#71717A">KODE</text>
+    <text x="515" y="39" font-size="8.8" font-weight="700" fill="#0D1C2F">SOP-LYN-04</text>
+
+    <text x="452" y="67" font-size="7.2" font-weight="600" fill="#71717A">VERSI</text>
+    <text x="515" y="67" font-size="8.5" font-weight="600" fill="#0D1C2F">v2.0 / Rev. 00</text>
+
+    <text x="452" y="95" font-size="7.2" font-weight="600" fill="#71717A">HALAMAN</text>
+    <text x="515" y="95" font-size="8.5" fill="#52525B">1 dari 1 (A4)</text>
+
+    <!-- Sub-metadata Strip -->
+    <rect x="27" y="112" width="576" height="22" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="39" y="126.5" font-size="7.6" fill="#52525B"><tspan font-weight="700" fill="#0D1C2F">Klasifikasi:</tspan> Terbuka (Eksternal)</text>
+    <line x1="186" y1="117" x2="186" y2="129" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="198" y="126.5" font-size="7.6" fill="#52525B"><tspan font-weight="700" fill="#0D1C2F">Unit Pemilik:</tspan> Layanan &amp; Kemitraan</text>
+    <line x1="364" y1="117" x2="364" y2="129" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="376" y="126.5" font-size="7.6" fill="#52525B"><tspan font-weight="700" fill="#0D1C2F">SLA:</tspan> 3 Hari Kerja</text>
+    <line x1="486" y1="117" x2="486" y2="129" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="498" y="126.5" font-size="7.6" fill="#52525B"><tspan font-weight="700" fill="#0D1C2F">Status:</tspan> Berlaku 2026</text>
+  </g>
+
+  <!-- Swimlane Frame -->
+  <g font-family="Roboto, Arial, sans-serif">
+    <!-- Subtle Alternating Lane Backgrounds -->
+    <rect x="27" y="178" width="192" height="622" fill="#FFFFFF"/>
+    <rect x="219" y="178" width="192" height="622" fill="#F8FAFC"/>
+    <rect x="411" y="178" width="192" height="622" fill="#FFFFFF"/>
+
+    <!-- Subtle Horizontal Rhythm Guide Lines -->
+    <g stroke="#F1F5F9" stroke-width="1">
+      <line x1="27" y1="232" x2="603" y2="232"/>
+      <line x1="27" y1="301" x2="603" y2="301"/>
+      <line x1="27" y1="372" x2="603" y2="372"/>
+      <line x1="27" y1="471" x2="603" y2="471"/>
+      <line x1="27" y1="547" x2="603" y2="547"/>
+      <line x1="27" y1="648" x2="603" y2="648"/>
+      <line x1="27" y1="724" x2="603" y2="724"/>
+    </g>
+
+    <!-- Lane Dividers -->
+    <line x1="219" y1="178" x2="219" y2="800" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="4 3"/>
+    <line x1="411" y1="178" x2="411" y2="800" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="4 3"/>
+
+    <!-- Swimlane Header Bar -->
+    <rect x="27" y="146" width="576" height="32" fill="#0D1C2F"/>
+    <line x1="219" y1="146" x2="219" y2="178" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="411" y1="146" x2="411" y2="178" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="123" y="166" font-size="9.2" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#FFFFFF">PIHAK EKSTERNAL</text>
+    <text x="315" y="166" font-size="9.2" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#FFFFFF">LAYANAN</text>
+    <text x="507" y="166" font-size="9.2" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#FFFFFF">VERIFIKATOR</text>
+
+    <!-- Outer Swimlane Border -->
+    <rect x="27" y="146" width="576" height="654" fill="none" stroke="#0D1C2F" stroke-width="1.2"/>
+
+    <!-- CONNECTORS -->
+    <g fill="none" stroke-linecap="square" stroke-linejoin="round">
+      <!-- Start -> 01 -->
+      <path d="M 123 222 L 123 240" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 01 -> 02 -->
+      <path d="M 196 265 L 240 265" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 02 -> 03 -->
+      <path d="M 315 288 L 315 312" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 03 -> 04 -->
+      <path d="M 388 337 L 432 337" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 04 -> D1 -->
+      <path d="M 507 360 L 507 382" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- D1 (Tidak) -> 04a -->
+      <path d="M 443 419 L 390 419" stroke="#52525B" stroke-width="1.15" stroke-dasharray="4 3" marker-end="url(#arrowDash)"/>
+      <!-- 04a -> 08 (top) via open Col 1 channel -->
+      <path d="M 242 419 L 123 419 L 123 664" stroke="#52525B" stroke-width="1.15" stroke-dasharray="4 3" marker-end="url(#arrowDash)"/>
+      <!-- D1 (Ya) -> 05 -->
+      <path d="M 507 454 L 507 486" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 05 -> 06 -->
+      <path d="M 434 511 L 390 511" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 06 -> D2 -->
+      <path d="M 315 534 L 315 558" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- D2 (Belum) -> 05 -->
+      <path d="M 379 595 L 507 595 L 507 536" stroke="#52525B" stroke-width="1.15" stroke-dasharray="4 3" marker-end="url(#arrowDash)"/>
+      <!-- D2 (Ya) -> 07 -->
+      <path d="M 315 630 L 315 664" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 07 -> 08 -->
+      <path d="M 242 689 L 198 689" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+      <!-- 08 -> End -->
+      <path d="M 123 712 L 123 734" stroke="#0D1C2F" stroke-width="1.25" marker-end="url(#arrowDark)"/>
+    </g>
+
+    <!-- Branch Labels -->
+    <g>
+      <rect x="398" y="410" width="35" height="16" rx="3" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="0.7"/>
+      <text x="415.5" y="421" font-size="7.6" font-weight="700" text-anchor="middle" fill="#52525B">Tidak</text>
+
+      <rect x="155" y="411" width="54" height="16" rx="3" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="0.7"/>
+      <text x="182" y="422" font-size="7.4" font-weight="700" text-anchor="middle" fill="#52525B">Klarifikasi</text>
+
+      <rect x="493" y="462" width="28" height="15" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7"/>
+      <text x="507" y="472.5" font-size="7.6" font-weight="700" text-anchor="middle" fill="#0D1C2F">Ya</text>
+
+      <rect x="424" y="586" width="38" height="16" rx="3" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="0.7"/>
+      <text x="443" y="597" font-size="7.6" font-weight="700" text-anchor="middle" fill="#52525B">Belum</text>
+
+      <rect x="301" y="639" width="28" height="15" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.7"/>
+      <text x="315" y="649.5" font-size="7.6" font-weight="700" text-anchor="middle" fill="#0D1C2F">Ya</text>
+    </g>
+
+    <!-- Start Pill -->
+    <rect x="65" y="194" width="116" height="28" rx="14" fill="#0D1C2F"/>
+    <text x="123" y="211.5" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#FFFFFF">MULAI</text>
+
+    <!-- Step 01 -->
+    <rect x="50" y="242" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="50" y="242" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="59" y="251.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">01</text>
+    <text x="123" y="263" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Sampaikan Pengaduan</text>
+    <text x="123" y="276" font-size="8.3" text-anchor="middle" fill="#3F3F46">atau Usulan Mitra</text>
+
+    <!-- Step 02 -->
+    <rect x="242" y="242" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="242" y="242" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="251" y="251.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">02</text>
+    <text x="315" y="263" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Terima &amp; Buat Nomor</text>
+    <text x="315" y="276" font-size="8.3" text-anchor="middle" fill="#3F3F46">Tiket Pelacakan</text>
+
+    <!-- Step 03 -->
+    <rect x="242" y="314" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="242" y="314" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="251" y="323.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">03</text>
+    <text x="315" y="335" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Klasifikasi Kategori</text>
+    <text x="315" y="348" font-size="8.3" text-anchor="middle" fill="#3F3F46">&amp; Skala Prioritas</text>
+
+    <!-- Step 04 -->
+    <rect x="434" y="314" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="434" y="314" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="443" y="323.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">04</text>
+    <text x="507" y="335" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Investigasi Awal &amp;</text>
+    <text x="507" y="348" font-size="8.3" text-anchor="middle" fill="#3F3F46">Verifikasi Fakta</text>
+
+    <!-- Diamond D1: Tervalidasi? -->
+    <polygon points="507,384 571,419 507,454 443,419" fill="#FFC220" stroke="#0D1C2F" stroke-width="1.2"/>
+    <text x="507" y="416.5" font-size="8.2" font-weight="700" text-anchor="middle" fill="#0D1C2F">Pengaduan</text>
+    <text x="507" y="428" font-size="8.2" font-weight="700" text-anchor="middle" fill="#0D1C2F">Tervalidasi?</text>
+
+    <!-- Step 04a: Klarifikasi Tertulis -->
+    <rect x="242" y="396" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="242" y="396" width="22" height="13" rx="2" fill="#52525B"/>
+    <text x="253" y="405.5" font-size="6.9" font-weight="700" text-anchor="middle" fill="#FFFFFF">04a</text>
+    <text x="315" y="417" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Kirim Klarifikasi</text>
+    <text x="315" y="430" font-size="8.3" text-anchor="middle" fill="#3F3F46">Tertulis ke Pelapor</text>
+
+    <!-- Step 05 -->
+    <rect x="434" y="488" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="434" y="488" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="443" y="497.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">05</text>
+    <text x="507" y="509" font-size="8.7" font-weight="700" text-anchor="middle" fill="#0D1C2F">Tetapkan Solusi &amp;</text>
+    <text x="507" y="522" font-size="8.3" text-anchor="middle" fill="#3F3F46">Rencana Tindak Lanjut</text>
+
+    <!-- Step 06 -->
+    <rect x="242" y="488" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="242" y="488" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="251" y="497.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">06</text>
+    <text x="315" y="509" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Koordinasi Eksekusi</text>
+    <text x="315" y="522" font-size="8.3" text-anchor="middle" fill="#3F3F46">&amp; Umpan Balik Resmi</text>
+
+    <!-- Diamond D2: Tindak Lanjut Tuntas? -->
+    <polygon points="315,560 379,595 315,630 251,595" fill="#FFC220" stroke="#0D1C2F" stroke-width="1.2"/>
+    <text x="315" y="592.5" font-size="8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Tindak Lanjut</text>
+    <text x="315" y="604" font-size="8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Tuntas?</text>
+
+    <!-- Step 07 -->
+    <rect x="242" y="666" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="242" y="666" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="251" y="675.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">07</text>
+    <text x="315" y="687" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Tutup Tiket &amp;</text>
+    <text x="315" y="700" font-size="8.3" text-anchor="middle" fill="#3F3F46">Rekap Evaluasi Mutu</text>
+
+    <!-- Step 08 -->
+    <rect x="50" y="666" width="146" height="46" rx="4" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1.2"/>
+    <rect x="50" y="666" width="18" height="13" rx="2" fill="#0D1C2F"/>
+    <text x="59" y="675.5" font-size="7" font-weight="700" text-anchor="middle" fill="#FFFFFF">08</text>
+    <text x="123" y="687" font-size="8.8" font-weight="700" text-anchor="middle" fill="#0D1C2F">Terima Tanggapan &amp;</text>
+    <text x="123" y="700" font-size="8.3" text-anchor="middle" fill="#3F3F46">Konfirmasi Akhir</text>
+
+    <!-- End Pill -->
+    <rect x="65" y="736" width="116" height="30" rx="15" fill="#0D1C2F"/>
+    <text x="123" y="754.5" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.4" fill="#FFFFFF">SELESAI</text>
+
+    <!-- Footnote -->
+    <text x="39" y="786" font-size="7.4" fill="#71717A">Catatan: Identitas pelapor dilindungi sesuai kebijakan kerahasiaan layanan dan etika kemitraan RAKAMA.</text>
+  </g>
+
+  <!-- Legend Bar -->
+  <g font-family="Roboto, Arial, sans-serif">
+    <rect x="27" y="810" width="576" height="28" rx="2" fill="#F8FAFC" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="41" y="827.5" font-size="7.6" font-weight="700" fill="#0D1C2F">LEGENDA:</text>
+
+    <rect x="96" y="818" width="24" height="12" rx="6" fill="#0D1C2F"/>
+    <text x="126" y="827.5" font-size="7.5" fill="#3F3F46">Mulai / Selesai</text>
+
+    <rect x="196" y="818" width="22" height="12" rx="2" fill="#F4F4F5" stroke="#0D1C2F" stroke-width="1"/>
+    <text x="224" y="827.5" font-size="7.5" fill="#3F3F46">Aktivitas Proses</text>
+
+    <polygon points="310,816 320,824 310,832 300,824" fill="#FFC220" stroke="#0D1C2F" stroke-width="1"/>
+    <text x="326" y="827.5" font-size="7.5" fill="#3F3F46">Keputusan</text>
+
+    <line x1="384" y1="824" x2="412" y2="824" stroke="#0D1C2F" stroke-width="1.2" marker-end="url(#arrowDark)"/>
+    <text x="420" y="827.5" font-size="7.5" fill="#3F3F46">Alur Utama</text>
+
+    <line x1="484" y1="824" x2="512" y2="824" stroke="#52525B" stroke-width="1.15" stroke-dasharray="4 3" marker-end="url(#arrowDash)"/>
+    <text x="518" y="827.5" font-size="7.5" fill="#3F3F46">Revisi / Klarifikasi</text>
+  </g>
+
+  <!-- Document Footer -->
+  <g font-family="Roboto, Arial, sans-serif">
+    <line x1="27" y1="850" x2="603" y2="850" stroke="#0D1C2F" stroke-opacity="0.25" stroke-width="0.9"/>
+    <text x="27" y="867" font-size="7.5" fill="#71717A">RAKAMA — Dokumen Sistem Tata Kelola</text>
+    <text x="315" y="867" font-size="7.5" font-weight="700" text-anchor="middle" fill="#52525B">SOP-LYN-04  |  Versi 2.0</text>
+    <text x="603" y="867" font-size="7.5" text-anchor="end" fill="#71717A">Halaman 1 dari 1</text>
+    <rect x="0" y="887" width="630" height="4" fill="#0D1C2F"/>
+  </g>
+</svg>

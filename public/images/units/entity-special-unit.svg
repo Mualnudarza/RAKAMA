@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Special Unit Healthcare and Integrated Laboratory Illustration">
+  <defs>
+    <linearGradient id="es-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F"/>
+      <stop offset="56%" stop-color="#081424"/>
+      <stop offset="100%" stop-color="#050E1A"/>
+    </linearGradient>
+    <radialGradient id="es-glow-green" cx="50%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="es-glow-blue" cx="80%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="es-dome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#0389FF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="es-wing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142A45"/>
+      <stop offset="100%" stop-color="#071220"/>
+    </linearGradient>
+    <linearGradient id="es-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#4ADE80" stop-opacity="0.95"/>
+      <stop offset="72%" stop-color="#0389FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="es-bottom-scrim" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#050E1A" stop-opacity="0.98"/>
+      <stop offset="32%" stop-color="#050E1A" stop-opacity="0.94"/>
+      <stop offset="50%" stop-color="#050E1A" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#es-bg)"/>
+  <rect width="800" height="800" fill="url(#es-glow-green)"/>
+  <rect width="800" height="800" fill="url(#es-glow-blue)"/>
+
+  <!-- Precision laboratory coordinate grid (upper zone) -->
+  <g stroke="#DEE9F6" stroke-opacity="0.06" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="520"/>
+    <line x1="200" y1="0" x2="200" y2="520"/>
+    <line x1="300" y1="0" x2="300" y2="520"/>
+    <line x1="400" y1="0" x2="400" y2="520"/>
+    <line x1="500" y1="0" x2="500" y2="520"/>
+    <line x1="600" y1="0" x2="600" y2="520"/>
+    <line x1="700" y1="0" x2="700" y2="520"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+  </g>
+
+  <!-- Concentric scientific calibration rings -->
+  <g fill="none">
+    <circle cx="400" cy="288" r="224" stroke="#0389FF" stroke-opacity="0.2" stroke-width="1.2"/>
+    <circle cx="400" cy="288" r="182" stroke="#4ADE80" stroke-opacity="0.26" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <circle cx="400" cy="288" r="134" stroke="#DEE9F6" stroke-opacity="0.14" stroke-width="1"/>
+  </g>
+
+  <!-- Hexagonal molecular lattice background -->
+  <g fill="none" stroke="#4ADE80" stroke-opacity="0.28" stroke-width="1.4">
+    <polygon points="154,158 184,140 214,158 214,192 184,210 154,192"/>
+    <polygon points="214,192 244,174 274,192 274,226 244,244 214,226"/>
+    <polygon points="586,136 618,118 650,136 650,172 618,190 586,172"/>
+    <polygon points="546,196 578,178 610,196 610,232 578,250 546,232"/>
+  </g>
+  <g>
+    <circle cx="184" cy="140" r="3.5" fill="#4ADE80"/>
+    <circle cx="274" cy="226" r="3.5" fill="#0389FF"/>
+    <circle cx="618" cy="118" r="3.5" fill="#0389FF"/>
+    <circle cx="578" cy="250" r="3.5" fill="#4ADE80"/>
+  </g>
+
+  <!-- Flanking integrated healthcare / research wings -->
+  <g>
+    <rect x="88" y="318" width="176" height="170" rx="14" fill="url(#es-wing)" stroke="#0389FF" stroke-opacity="0.4" stroke-width="1.3"/>
+    <rect x="536" y="318" width="176" height="170" rx="14" fill="url(#es-wing)" stroke="#4ADE80" stroke-opacity="0.4" stroke-width="1.3"/>
+    <!-- Left wing horizontal glass strips -->
+    <g fill="#0389FF" fill-opacity="0.24">
+      <rect x="114" y="346" width="124" height="14" rx="4"/>
+      <rect x="114" y="376" width="124" height="14" rx="4"/>
+      <rect x="114" y="406" width="124" height="14" rx="4"/>
+      <rect x="114" y="436" width="84" height="14" rx="4"/>
+    </g>
+    <!-- Right wing horizontal glass strips -->
+    <g fill="#4ADE80" fill-opacity="0.24">
+      <rect x="562" y="346" width="124" height="14" rx="4"/>
+      <rect x="562" y="376" width="124" height="14" rx="4"/>
+      <rect x="562" y="406" width="124" height="14" rx="4"/>
+      <rect x="562" y="436" width="84" height="14" rx="4"/>
+    </g>
+  </g>
+
+  <!-- Central glass research atrium dome -->
+  <g>
+    <path d="M236 488 L236 286 C236 196, 309 124, 400 124 C491 124, 564 196, 564 286 L564 488 Z" fill="url(#es-dome)" stroke="#4ADE80" stroke-opacity="0.62" stroke-width="1.8"/>
+    <!-- Internal structural ribs -->
+    <g fill="none" stroke="#0389FF" stroke-opacity="0.34" stroke-width="1.2">
+      <path d="M294 488 L294 288 C294 218, 341 160, 400 124"/>
+      <path d="M506 488 L506 288 C506 218, 459 160, 400 124"/>
+      <line x1="236" y1="296" x2="564" y2="296"/>
+      <line x1="236" y1="364" x2="564" y2="364"/>
+      <line x1="236" y1="432" x2="564" y2="432"/>
+    </g>
+    <!-- Central vertical core and clean healthcare cross beacon -->
+    <rect x="348" y="218" width="104" height="104" rx="24" fill="#0D1C2F" fill-opacity="0.92" stroke="#4ADE80" stroke-opacity="0.82" stroke-width="2"/>
+    <rect x="388" y="242" width="24" height="56" rx="6" fill="#4ADE80"/>
+    <rect x="372" y="258" width="56" height="24" rx="6" fill="#4ADE80"/>
+    <circle cx="400" cy="270" r="5" fill="#0D1C2F"/>
+  </g>
+
+  <!-- Crisp diagnostic biosignal pulse wave across the atrium datum -->
+  <path d="M40 426 L220 426 L258 426 L282 390 L312 454 L344 374 L374 446 L400 412 L426 426 L464 426 L496 398 L524 444 L554 426 L760 426" fill="none" stroke="url(#es-pulse)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="344" cy="374" r="4.5" fill="#4ADE80"/>
+  <circle cx="496" cy="398" r="4" fill="#0389FF"/>
+
+  <!-- Ground horizon base above caption clearance zone -->
+  <rect x="56" y="486" width="688" height="8" rx="4" fill="#0D1C2F" stroke="#0389FF" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="236" y1="486" x2="564" y2="486" stroke="#4ADE80" stroke-opacity="0.86" stroke-width="2.5"/>
+
+  <!-- Clean spacious dark lower area for white caption overlay card -->
+  <rect width="800" height="800" fill="url(#es-bottom-scrim)"/>
+  <!-- Subtle right-bottom brand accent well clear of bottom-left overlay card -->
+  <g fill-opacity="0.28">
+    <rect x="646" y="718" width="68" height="4" rx="2" fill="#4ADE80"/>
+    <rect x="724" y="718" width="32" height="4" rx="2" fill="#0389FF"/>
+  </g>
+</svg>

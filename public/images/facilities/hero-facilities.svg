@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420" role="img" aria-label="Aerial abstract illustration of integrated modern facilities campus">
+  <defs>
+    <linearGradient id="hf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050E1A"/>
+      <stop offset="52%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#102136"/>
+    </linearGradient>
+    <radialGradient id="hf-g1" cx="74%" cy="28%" r="44%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hf-g2" cx="22%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0DD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hf-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#DEE9F6" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="hf-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050E1A" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="hf-panel2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.10"/>
+    </linearGradient>
+    <radialGradient id="hf-g3" cx="56%" cy="72%" r="36%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hf-g4" cx="88%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hf-glass-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0DD3FF" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="hf-glass-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="hf-glass-amber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#102136" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="hf-road" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0DD3FF" stop-opacity="0.52"/>
+      <stop offset="68%" stop-color="#4ADE80" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0.58"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#hf-bg)"/>
+  <rect width="1600" height="420" fill="url(#hf-grid)"/>
+  <rect width="1600" height="420" fill="url(#hf-g1)"/>
+  <rect width="1600" height="420" fill="url(#hf-g2)"/>
+  <rect width="1600" height="420" fill="url(#hf-g3)"/>
+  <rect width="1600" height="420" fill="url(#hf-g4)"/>
+  <g stroke="#DEE9F6" stroke-opacity="0.055" stroke-width="1">
+    <line x1="-660" y1="420" x2="-140" y2="110"/>
+    <line x1="-550" y1="420" x2="-30" y2="110"/>
+    <line x1="-440" y1="420" x2="80" y2="110"/>
+    <line x1="-330" y1="420" x2="190" y2="110"/>
+    <line x1="-220" y1="420" x2="300" y2="110"/>
+    <line x1="-110" y1="420" x2="410" y2="110"/>
+    <line x1="0" y1="420" x2="520" y2="110"/>
+    <line x1="110" y1="420" x2="630" y2="110"/>
+    <line x1="220" y1="420" x2="740" y2="110"/>
+    <line x1="330" y1="420" x2="850" y2="110"/>
+    <line x1="440" y1="420" x2="960" y2="110"/>
+    <line x1="550" y1="420" x2="1070" y2="110"/>
+    <line x1="660" y1="420" x2="1180" y2="110"/>
+    <line x1="770" y1="420" x2="1290" y2="110"/>
+    <line x1="880" y1="420" x2="1400" y2="110"/>
+    <line x1="990" y1="420" x2="1510" y2="110"/>
+    <line x1="1100" y1="420" x2="1620" y2="110"/>
+    <line x1="1210" y1="420" x2="1730" y2="110"/>
+    <line x1="1320" y1="420" x2="1840" y2="110"/>
+    <line x1="1430" y1="420" x2="1950" y2="110"/>
+    <line x1="1540" y1="420" x2="2060" y2="110"/>
+    <line x1="1650" y1="420" x2="2170" y2="110"/>
+    <line x1="1760" y1="420" x2="2280" y2="110"/>
+    <line x1="1870" y1="420" x2="2390" y2="110"/>
+    <line x1="1980" y1="420" x2="2500" y2="110"/>
+    <line x1="2090" y1="420" x2="2610" y2="110"/>
+    <line x1="2200" y1="420" x2="2720" y2="110"/>
+    <line x1="2310" y1="420" x2="2830" y2="110"/>
+    <line x1="0" y1="130" x2="1600" y2="130"/>
+    <line x1="0" y1="158" x2="1600" y2="158"/>
+    <line x1="0" y1="186" x2="1600" y2="186"/>
+    <line x1="0" y1="214" x2="1600" y2="214"/>
+    <line x1="0" y1="242" x2="1600" y2="242"/>
+    <line x1="0" y1="270" x2="1600" y2="270"/>
+    <line x1="0" y1="298" x2="1600" y2="298"/>
+    <line x1="0" y1="326" x2="1600" y2="326"/>
+    <line x1="0" y1="354" x2="1600" y2="354"/>
+    <line x1="0" y1="382" x2="1600" y2="382"/>
+    <line x1="0" y1="410" x2="1600" y2="410"/>
+    <line x1="0" y1="438" x2="1600" y2="438"/>
+    <line x1="0" y1="466" x2="1600" y2="466"/>
+    <line x1="0" y1="494" x2="1600" y2="494"/>
+  </g>
+  <g fill="none" stroke-width="1.2">
+    <ellipse cx="260" cy="310" rx="220" ry="70" stroke="#0389FF" stroke-opacity="0.14"/>
+    <ellipse cx="260" cy="310" rx="310" ry="98" stroke="#0DD3FF" stroke-opacity="0.09" stroke-dasharray="6 10"/>
+    <ellipse cx="1090" cy="245" rx="440" ry="132" stroke="#0DD3FF" stroke-opacity="0.12"/>
+    <ellipse cx="1090" cy="245" rx="540" ry="165" stroke="#4ADE80" stroke-opacity="0.09" stroke-dasharray="8 12"/>
+  </g>
+  <g fill="none" stroke="url(#hf-road)" stroke-width="2.4">
+    <path d="M 120 356 L 440 288 L 760 318 L 1090 250 L 1430 294 L 1600 258"/>
+    <path d="M 520 420 L 790 292 L 1080 310 L 1360 220 L 1600 232" stroke-opacity="0.55" stroke-width="1.4"/>
+    <path d="M 700 186 L 980 234 L 1220 188 L 1510 248" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="5 7"/>
+  </g>
+  <g>
+    <polygon points="573.0,226.0 573.0,272.0 665.0,318.0 665.0,272.0" fill="#0A1B30" stroke="#0389FF" stroke-opacity="0.52" stroke-width="1"/>
+<polygon points="665.0,272.0 665.0,318.0 731.0,285.0 731.0,239.0" fill="#0E2642" stroke="#0389FF" stroke-opacity="0.52" stroke-width="1"/>
+<polygon points="639.0,193.0 573.0,226.0 665.0,272.0 731.0,239.0" fill="#163556" stroke="#0389FF" stroke-opacity="0.72" stroke-width="1"/>
+    <polygon points="686.0,191.0 686.0,253.0 760.0,290.0 760.0,228.0" fill="#0B1E36" stroke="#0DD3FF" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="760.0,228.0 760.0,290.0 812.0,264.0 812.0,202.0" fill="#102B4A" stroke="#0DD3FF" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="738.0,165.0 686.0,191.0 760.0,228.0 812.0,202.0" fill="#193F66" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1"/>
+    <polygon points="602,250 618,236 626,246" fill="#0DD3FF" fill-opacity="0.38" stroke="#0DD3FF" stroke-opacity="0.7" stroke-width="0.9"/>
+    <polygon points="626,238 642,224 650,234" fill="#0DD3FF" fill-opacity="0.38" stroke="#0DD3FF" stroke-opacity="0.7" stroke-width="0.9"/>
+    <polygon points="650,226 666,212 674,222" fill="#0DD3FF" fill-opacity="0.38" stroke="#0DD3FF" stroke-opacity="0.7" stroke-width="0.9"/>
+    <rect x="726" y="186" width="28" height="54" fill="url(#hf-glass-blue)" stroke="#0DD3FF" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="740" cy="186" rx="14" ry="5.5" fill="#184775" stroke="#0DD3FF" stroke-opacity="0.75" stroke-width="1"/>
+    <ellipse cx="740" cy="240" rx="14" ry="5" fill="#0A1B30" stroke="#0389FF" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="758" y="162" width="28" height="62" fill="url(#hf-glass-blue)" stroke="#0DD3FF" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="772" cy="162" rx="14" ry="5.5" fill="#184775" stroke="#0DD3FF" stroke-opacity="0.75" stroke-width="1"/>
+    <ellipse cx="772" cy="224" rx="14" ry="5" fill="#0A1B30" stroke="#0389FF" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="792" y="194" width="24" height="46" fill="url(#hf-glass-blue)" stroke="#0DD3FF" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="804" cy="194" rx="12" ry="5.5" fill="#184775" stroke="#0DD3FF" stroke-opacity="0.75" stroke-width="1"/>
+    <ellipse cx="804" cy="240" rx="12" ry="5" fill="#0A1B30" stroke="#0389FF" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <g>
+    <ellipse cx="930" cy="306" rx="58" ry="22" fill="#102136" stroke="#FFC220" stroke-opacity="0.52" stroke-width="1.3"/>
+    <ellipse cx="930" cy="306" rx="40" ry="15" fill="#0D1C2F" stroke="#0389FF" stroke-opacity="0.48" stroke-width="1"/>
+    <ellipse cx="930" cy="306" rx="22" ry="8" fill="#FFC220" fill-opacity="0.28"/>
+    <polygon points="904.0,139.0 904.0,217.0 970.0,250.0 970.0,172.0" fill="#0E223A" stroke="#FFC220" stroke-opacity="0.56" stroke-width="1"/>
+<polygon points="970.0,172.0 970.0,250.0 1026.0,222.0 1026.0,144.0" fill="#15304F" stroke="#FFC220" stroke-opacity="0.56" stroke-width="1"/>
+<polygon points="960.0,111.0 904.0,139.0 970.0,172.0 1026.0,144.0" fill="#223E5C" stroke="#FFC220" stroke-opacity="0.76" stroke-width="1"/>
+    <polygon points="982.0,216.0 982.0,258.0 1038.0,286.0 1038.0,244.0" fill="#0D1E34" stroke="#0389FF" stroke-opacity="0.5" stroke-width="1"/>
+<polygon points="1038.0,244.0 1038.0,286.0 1086.0,262.0 1086.0,220.0" fill="#122B46" stroke="#0389FF" stroke-opacity="0.5" stroke-width="1"/>
+<polygon points="1030.0,192.0 982.0,216.0 1038.0,244.0 1086.0,220.0" fill="#1C3654" stroke="#0389FF" stroke-opacity="0.7" stroke-width="1"/>
+    <line x1="920" y1="198" x2="964" y2="216" stroke="#FFC220" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="920" y1="212" x2="964" y2="230" stroke="#FFC220" stroke-opacity="0.62" stroke-width="2.2"/>
+    <line x1="920" y1="226" x2="964" y2="244" stroke="#FFC220" stroke-opacity="0.62" stroke-width="2.2"/>
+  </g>
+  <g>
+    <polygon points="1087.0,163.0 1087.0,255.0 1165.0,294.0 1165.0,202.0" fill="#081C26" stroke="#4ADE80" stroke-opacity="0.62" stroke-width="1"/>
+<polygon points="1165.0,202.0 1165.0,294.0 1237.0,258.0 1237.0,166.0" fill="#0E2F3A" stroke="#4ADE80" stroke-opacity="0.62" stroke-width="1"/>
+<polygon points="1159.0,127.0 1087.0,163.0 1165.0,202.0 1237.0,166.0" fill="#163B40" stroke="#4ADE80" stroke-opacity="0.8200000000000001" stroke-width="1"/>
+    <polygon points="1183.0,141.0 1183.0,209.0 1245.0,240.0 1245.0,172.0" fill="#091F2A" stroke="#0DD3FF" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="1245.0,172.0 1245.0,240.0 1299.0,213.0 1299.0,145.0" fill="#103242" stroke="#0DD3FF" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="1237.0,114.0 1183.0,141.0 1245.0,172.0 1299.0,145.0" fill="#163B44" stroke="#0DD3FF" stroke-opacity="0.78" stroke-width="1"/>
+    <polygon points="1132.0,210.0 1122.0,227.3 1102.0,227.3 1092.0,210.0 1102.0,192.7 1122.0,192.7" fill="url(#hf-glass-green)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="1162.0,190.0 1154.0,203.9 1138.0,203.9 1130.0,190.0 1138.0,176.1 1154.0,176.1" fill="url(#hf-glass-green)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.2"/>
+    <polygon points="1127.0,248.0 1119.5,261.0 1104.5,261.0 1097.0,248.0 1104.5,235.0 1119.5,235.0" fill="url(#hf-glass-green)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.2"/>
+    <path d="M1156 172 H1174 M1165 163 V181" stroke="#4ADE80" stroke-opacity="0.88" stroke-width="2.6"/>
+  </g>
+  <g>
+    <polygon points="1313.0,137.0 1313.0,255.0 1375.0,286.0 1375.0,168.0" fill="#0E2136" stroke="#FFC220" stroke-opacity="0.62" stroke-width="1"/>
+<polygon points="1375.0,168.0 1375.0,286.0 1431.0,258.0 1431.0,140.0" fill="#17324A" stroke="#FFC220" stroke-opacity="0.62" stroke-width="1"/>
+<polygon points="1369.0,109.0 1313.0,137.0 1375.0,168.0 1431.0,140.0" fill="#253B4E" stroke="#FFC220" stroke-opacity="0.8200000000000001" stroke-width="1"/>
+    <polygon points="1388.0,53.0 1388.0,221.0 1446.0,250.0 1446.0,82.0" fill="#10243B" stroke="#FFC220" stroke-opacity="0.68" stroke-width="1"/>
+<polygon points="1446.0,82.0 1446.0,250.0 1498.0,224.0 1498.0,56.0" fill="#1A3852" stroke="#FFC220" stroke-opacity="0.68" stroke-width="1"/>
+<polygon points="1440.0,27.0 1388.0,53.0 1446.0,82.0 1498.0,56.0" fill="#2A4458" stroke="#FFC220" stroke-opacity="0.8800000000000001" stroke-width="1"/>
+    <polygon points="1448.0,185.0 1448.0,271.0 1514.0,304.0 1514.0,218.0" fill="#0C2133" stroke="#4ADE80" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="1514.0,218.0 1514.0,304.0 1568.0,277.0 1568.0,191.0" fill="#14313D" stroke="#4ADE80" stroke-opacity="0.58" stroke-width="1"/>
+<polygon points="1502.0,158.0 1448.0,185.0 1514.0,218.0 1568.0,191.0" fill="#1C3B44" stroke="#4ADE80" stroke-opacity="0.78" stroke-width="1"/>
+    <line x1="1400" y1="106" x2="1442" y2="124" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="122" x2="1442" y2="140" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="138" x2="1442" y2="156" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="154" x2="1442" y2="172" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="170" x2="1442" y2="188" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="186" x2="1442" y2="204" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="202" x2="1442" y2="220" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1400" y1="218" x2="1442" y2="236" stroke="#FFC220" stroke-opacity="0.58" stroke-width="2"/>
+    <line x1="1325" y1="186" x2="1370" y2="205" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <line x1="1325" y1="202" x2="1370" y2="221" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <line x1="1325" y1="218" x2="1370" y2="237" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <line x1="1325" y1="234" x2="1370" y2="253" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <line x1="1325" y1="250" x2="1370" y2="269" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <line x1="1325" y1="266" x2="1370" y2="285" stroke="#FFC220" stroke-opacity="0.48" stroke-width="1.8"/>
+    <circle cx="1448" cy="86" r="4" fill="#4ADE80" fill-opacity="0.85"/>
+    <circle cx="1375" cy="168" r="4" fill="#4ADE80" fill-opacity="0.85"/>
+    <circle cx="1514" cy="218" r="4" fill="#4ADE80" fill-opacity="0.85"/>
+  </g>
+  <g>
+    <circle cx="220" cy="334" r="9.5" fill="#0389FF" fill-opacity="0.16"/>
+    <circle cx="220" cy="334" r="4.5" fill="#0389FF"/>
+    <circle cx="440" cy="288" r="10" fill="#0DD3FF" fill-opacity="0.16"/>
+    <circle cx="440" cy="288" r="5" fill="#0DD3FF"/>
+    <circle cx="665" cy="318" r="10.5" fill="#0389FF" fill-opacity="0.16"/>
+    <circle cx="665" cy="318" r="5.5" fill="#0389FF"/>
+    <circle cx="760" cy="290" r="9.5" fill="#0DD3FF" fill-opacity="0.16"/>
+    <circle cx="760" cy="290" r="4.5" fill="#0DD3FF"/>
+    <circle cx="930" cy="306" r="10.5" fill="#FFC220" fill-opacity="0.16"/>
+    <circle cx="930" cy="306" r="5.5" fill="#FFC220"/>
+    <circle cx="1090" cy="250" r="10" fill="#4ADE80" fill-opacity="0.16"/>
+    <circle cx="1090" cy="250" r="5" fill="#4ADE80"/>
+    <circle cx="1165" cy="294" r="10.5" fill="#4ADE80" fill-opacity="0.16"/>
+    <circle cx="1165" cy="294" r="5.5" fill="#4ADE80"/>
+    <circle cx="1375" cy="286" r="10" fill="#FFC220" fill-opacity="0.16"/>
+    <circle cx="1375" cy="286" r="5" fill="#FFC220"/>
+    <circle cx="1446" cy="250" r="9.5" fill="#FFC220" fill-opacity="0.16"/>
+    <circle cx="1446" cy="250" r="4.5" fill="#FFC220"/>
+    <circle cx="1514" cy="304" r="10" fill="#4ADE80" fill-opacity="0.16"/>
+    <circle cx="1514" cy="304" r="5" fill="#4ADE80"/>
+  </g>
+  <g>
+    <rect x="0" y="414" width="400" height="6" fill="#0389FF" fill-opacity="0.78"/>
+    <rect x="400" y="414" width="400" height="6" fill="#0DD3FF" fill-opacity="0.72"/>
+    <rect x="800" y="414" width="400" height="6" fill="#4ADE80" fill-opacity="0.72"/>
+    <rect x="1200" y="414" width="400" height="6" fill="#FFC220" fill-opacity="0.78"/>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" role="img" aria-label="Open campus plaza with twin learning pavilions and skybridge">
+  <defs>
+    <linearGradient id="f23-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F"/>
+      <stop offset="52%" stop-color="#102136"/>
+      <stop offset="100%" stop-color="#0D1F34"/>
+    </linearGradient>
+    <radialGradient id="f23-g1" cx="24%" cy="26%" r="52%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0389FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f23-g2" cx="78%" cy="72%" r="50%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="f23-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#DEE9F6" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="f23-panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0389FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="f23-panel2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#102136" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="500" fill="url(#f23-bg)"/>
+  <rect width="600" height="500" fill="url(#f23-grid)"/>
+  <rect width="600" height="500" fill="url(#f23-g1)"/>
+  <rect width="600" height="500" fill="url(#f23-g2)"/>
+  <rect x="18" y="18" width="564" height="464" fill="none" stroke="#FFC220" stroke-opacity="0.14" stroke-width="1"/>
+  <g stroke="#FFC220" stroke-opacity="0.55" stroke-width="1.8" fill="none">
+    <path d="M18 42 V18 H42"/>
+    <path d="M558 18 H582 V42"/>
+    <path d="M18 458 V482 H42"/>
+    <path d="M558 482 H582 V458"/>
+  </g>
+  <g fill="none">
+    <ellipse cx="300" cy="368" rx="224" ry="70" fill="#122840" fill-opacity="0.6" stroke="#0389FF" stroke-opacity="0.35" stroke-width="1.4"/>
+    <ellipse cx="300" cy="368" rx="146" ry="44" stroke="#FFC220" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <ellipse cx="300" cy="368" rx="68" ry="20" fill="#FFC220" fill-opacity="0.20" stroke="#FFC220" stroke-opacity="0.75" stroke-width="1.2"/>
+  </g>
+  <g>
+    <polygon points="104.0,162.0 104.0,290.0 196.0,336.0 196.0,208.0" fill="#0C2138" stroke="#0389FF" stroke-opacity="0.65" stroke-width="1"/>
+<polygon points="196.0,208.0 196.0,336.0 264.0,302.0 264.0,174.0" fill="#133150" stroke="#0389FF" stroke-opacity="0.65" stroke-width="1"/>
+<polygon points="172.0,128.0 104.0,162.0 196.0,208.0 264.0,174.0" fill="#1F4266" stroke="#0389FF" stroke-opacity="0.8500000000000001" stroke-width="1"/>
+  </g>
+  <g>
+    <polygon points="340.0,131.0 340.0,283.0 426.0,326.0 426.0,174.0" fill="#0E233A" stroke="#FFC220" stroke-opacity="0.68" stroke-width="1"/>
+<polygon points="426.0,174.0 426.0,326.0 498.0,290.0 498.0,138.0" fill="#153452" stroke="#FFC220" stroke-opacity="0.68" stroke-width="1"/>
+<polygon points="412.0,95.0 340.0,131.0 426.0,174.0 498.0,138.0" fill="#24486A" stroke="#FFC220" stroke-opacity="0.8800000000000001" stroke-width="1"/>
+  </g>
+  <g>
+    <polygon points="196,246 340,214 340,240 196,272" fill="#0389FF" fill-opacity="0.42" stroke="#FFC220" stroke-opacity="0.78" stroke-width="1.4"/>
+    <line x1="196" y1="259" x2="340" y2="227" stroke="#FFC220" stroke-opacity="0.65" stroke-width="1.5"/>
+  </g>
+  <g>
+    <line x1="126" y1="232" x2="180" y2="258" stroke="#FFC220" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="126" y1="260" x2="180" y2="286" stroke="#FFC220" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="126" y1="288" x2="180" y2="314" stroke="#FFC220" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="360" y1="200" x2="412" y2="224" stroke="#0389FF" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="360" y1="228" x2="412" y2="252" stroke="#0389FF" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="360" y1="256" x2="412" y2="280" stroke="#0389FF" stroke-opacity="0.68" stroke-width="3"/>
+    <line x1="360" y1="284" x2="412" y2="308" stroke="#0389FF" stroke-opacity="0.68" stroke-width="3"/>
+  </g>
+  <g>
+    <line x1="266" y1="386" x2="266" y2="404" stroke="#FFC220" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="266" cy="384" r="16" fill="#0389FF" fill-opacity="0.28" stroke="#FFC220" stroke-opacity="0.58" stroke-width="1.2"/>
+    <line x1="336" y1="392" x2="336" y2="410" stroke="#FFC220" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="336" cy="390" r="14" fill="#0389FF" fill-opacity="0.28" stroke="#FFC220" stroke-opacity="0.58" stroke-width="1.2"/>
+    <line x1="490" y1="356" x2="490" y2="374" stroke="#FFC220" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="490" cy="354" r="18" fill="#0389FF" fill-opacity="0.28" stroke="#FFC220" stroke-opacity="0.58" stroke-width="1.2"/>
+    <line x1="98" y1="360" x2="98" y2="378" stroke="#FFC220" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="98" cy="358" r="15" fill="#0389FF" fill-opacity="0.28" stroke="#FFC220" stroke-opacity="0.58" stroke-width="1.2"/>
+  </g>
+  <rect x="18" y="476" width="564" height="6" fill="#0389FF" fill-opacity="0.72"/>
+</svg>

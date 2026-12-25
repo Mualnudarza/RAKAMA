@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="Foundation Social and Education Entity Illustration">
+  <defs>
+    <linearGradient id="ef-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2FAF5"/>
+      <stop offset="56%" stop-color="#EAF7F0"/>
+      <stop offset="100%" stop-color="#E3F5EA"/>
+    </linearGradient>
+    <radialGradient id="ef-glow-green" cx="24%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ef-glow-gold" cx="76%" cy="24%" r="44%">
+      <stop offset="0%" stop-color="#FFC220" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ef-arch-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F"/>
+      <stop offset="100%" stop-color="#19324F"/>
+    </linearGradient>
+    <linearGradient id="ef-leaf-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="ef-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC220"/>
+      <stop offset="100%" stop-color="#FFC220" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="ef-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C2F" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0D1C2F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="700" fill="url(#ef-bg)"/>
+  <rect width="800" height="700" fill="url(#ef-glow-green)"/>
+  <rect width="800" height="700" fill="url(#ef-glow-gold)"/>
+
+  <!-- Soft organic backdrop blobs -->
+  <path d="M126 392 C110 242, 224 126, 392 132 C546 138, 676 238, 666 398 C656 544, 524 606, 378 594 C228 582, 142 536, 126 392 Z" fill="#FFFFFF" fill-opacity="0.58"/>
+  <circle cx="400" cy="350" r="218" fill="none" stroke="#4ADE80" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="8 8"/>
+  <circle cx="400" cy="350" r="268" fill="none" stroke="#0D1C2F" stroke-opacity="0.07" stroke-width="1"/>
+
+  <!-- Subtle sunlit halo -->
+  <circle cx="536" cy="186" r="64" fill="#FFC220" fill-opacity="0.18"/>
+  <circle cx="536" cy="186" r="40" fill="url(#ef-gold)"/>
+  <circle cx="536" cy="186" r="14" fill="#FFFFFF" fill-opacity="0.72"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="400" cy="554" rx="284" ry="24" fill="url(#ef-shadow)"/>
+
+  <!-- Flowing education and community hill arcs -->
+  <path d="M110 532 C226 458, 368 456, 514 528 C584 562, 650 562, 690 532 L690 554 L110 554 Z" fill="#4ADE80" fill-opacity="0.22"/>
+  <path d="M148 538 C282 478, 466 476, 652 538 L652 554 L148 554 Z" fill="#0D1C2F" fill-opacity="0.08"/>
+
+  <!-- Central pavilion arches representing inclusivity and learning -->
+  <g>
+    <!-- Outer arch -->
+    <path d="M212 544 L212 342 C212 238, 296 154, 400 154 C504 154, 588 238, 588 342 L588 544 Z" fill="url(#ef-arch-dark)"/>
+    <!-- Inner illuminated sanctuary arch -->
+    <path d="M254 544 L254 352 C254 271, 319 206, 400 206 C481 206, 546 271, 546 352 L546 544 Z" fill="#F2FAF5"/>
+    <!-- Layered harmonic inner ring -->
+    <path d="M294 544 L294 364 C294 305, 341 258, 400 258 C459 258, 506 305, 506 364 L506 544 Z" fill="#4ADE80" fill-opacity="0.22"/>
+    <path d="M332 544 L332 376 C332 338, 362 308, 400 308 C438 308, 468 338, 468 376 L468 544 Z" fill="#FFFFFF"/>
+
+    <!-- Open book / winged knowledge emblem inside pavilion -->
+    <path d="M400 410 C366 392, 326 394, 296 410 L296 490 C328 474, 366 474, 400 492 Z" fill="#4ADE80"/>
+    <path d="M400 410 C434 392, 474 394, 504 410 L504 490 C472 474, 434 474, 400 492 Z" fill="#0D1C2F"/>
+    <!-- Golden center spine and rising seed -->
+    <line x1="400" y1="404" x2="400" y2="500" stroke="#FFC220" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="400" cy="364" r="16" fill="#FFC220"/>
+    <circle cx="400" cy="364" r="7" fill="#FFFFFF"/>
+    <!-- Minimal page lines -->
+    <g stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="2" stroke-linecap="round">
+      <line x1="316" y1="428" x2="376" y2="424"/>
+      <line x1="316" y1="448" x2="368" y2="444"/>
+      <line x1="316" y1="468" x2="360" y2="464"/>
+    </g>
+    <g stroke="#4ADE80" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round">
+      <line x1="424" y1="424" x2="484" y2="428"/>
+      <line x1="432" y1="444" x2="484" y2="448"/>
+      <line x1="440" y1="464" x2="484" y2="468"/>
+    </g>
+  </g>
+
+  <!-- Left organic botanical leaf cluster -->
+  <g>
+    <path d="M196 520 C138 492, 108 426, 126 352 C188 378, 224 446, 196 520 Z" fill="url(#ef-leaf-a)"/>
+    <path d="M196 520 C154 470, 138 416, 126 352" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round"/>
+    <path d="M188 530 C122 536, 74 494, 62 436 C118 430, 168 468, 188 530 Z" fill="#0D1C2F" fill-opacity="0.86"/>
+  </g>
+
+  <!-- Right organic botanical leaf cluster -->
+  <g>
+    <path d="M604 518 C662 486, 692 418, 672 342 C610 370, 576 442, 604 518 Z" fill="url(#ef-leaf-a)"/>
+    <path d="M604 518 C646 466, 662 410, 672 342" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round"/>
+    <path d="M612 528 C678 536, 728 494, 740 436 C684 428, 632 466, 612 528 Z" fill="#FFC220" fill-opacity="0.88"/>
+  </g>
+
+  <!-- Harmonious community floating nodes -->
+  <g>
+    <circle cx="176" cy="242" r="26" fill="#FFFFFF" stroke="#4ADE80" stroke-width="2.5"/>
+    <circle cx="176" cy="242" r="9" fill="#0D1C2F"/>
+
+    <circle cx="642" cy="284" r="18" fill="#0D1C2F"/>
+    <circle cx="642" cy="284" r="6" fill="#4ADE80"/>
+
+    <circle cx="244" cy="148" r="10" fill="#FFC220"/>
+    <circle cx="400" cy="116" r="7" fill="#4ADE80"/>
+    <circle cx="582" cy="112" r="6" fill="#0D1C2F"/>
+  </g>
+
+  <!-- Delicate curved connector arcs -->
+  <g fill="none" stroke="#0D1C2F" stroke-opacity="0.18" stroke-width="1.4" stroke-dasharray="4 6">
+    <path d="M202 242 C258 214, 304 188, 344 166"/>
+    <path d="M510 186 C552 212, 594 242, 626 270"/>
+  </g>
+
+  <!-- Clean foundation plinth -->
+  <g>
+    <rect x="92" y="544" width="616" height="14" rx="7" fill="#0D1C2F"/>
+    <rect x="234" y="544" width="332" height="14" rx="7" fill="#4ADE80"/>
+    <rect x="356" y="544" width="88" height="14" rx="7" fill="#FFC220"/>
+  </g>
+  <g>
+    <rect x="278" y="582" width="108" height="6" rx="3" fill="#0D1C2F" fill-opacity="0.18"/>
+    <rect x="398" y="582" width="76" height="6" rx="3" fill="#4ADE80" fill-opacity="0.72"/>
+    <rect x="486" y="582" width="36" height="6" rx="3" fill="#FFC220" fill-opacity="0.85"/>
+  </g>
+</svg>

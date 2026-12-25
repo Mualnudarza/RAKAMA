@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 68" width="220" height="68" role="img" aria-label="LESTARI ENERGI">
+  <rect x="2" y="2" width="216" height="64" rx="10" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1.5"/>
+  <rect x="16" y="16" width="36" height="36" rx="8" fill="#050E1A"/>
+  <circle cx="46" cy="22" r="4" fill="#4ADE80"/>
+  <text x="34" y="39" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">LE</text>
+  <text x="64" y="39" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#18181B">LESTARI ENERGI</text>
+</svg>
